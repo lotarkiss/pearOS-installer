@@ -520,6 +520,9 @@ function select_language() {
     else if (strUser == "Czech") {
       window.location.href='lg/cs/page_examining.html';
     }
+    else if (strUser == "Hungarian") {
+      window.location.href='lg/hu/page_examining.html';
+    }
 }
 
 // Agreement modal functions
