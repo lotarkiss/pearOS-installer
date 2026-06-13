@@ -5,7 +5,7 @@
   <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" type="text/css" href="../../css/assistant-styles.css">
-    <title>pearOS NiceC0re Installer</title>
+    <title>pearOS NiceC0re telepítő</title>
   </head>
   <body>
     <div class="flex-container">
@@ -14,7 +14,7 @@
           <div class="tab active">
 	    <img class="release-logo-agreement" height="350px" src="../../resources/nicec0re-logo.png"/>
 	    <h1><b>pearOS NiceC0re</b></h1>
-	    <p align="center" class="setup-text">To continue installing the software, you must agree to the terms of the software license agreement</p>
+	    <p align="center" class="setup-text">A szoftver telepítésének folytatásához el kell fogadni az alábbi licenszszerződést.</p>
 
   <p align="left" class="license-agreement">
 <br>
@@ -171,7 +171,7 @@ The platform for online dispute resolution of the European Commission can be rea
 <br>
 <br>
 </div>
-<sub><p align="center" class="license-sub-text"><sub>A copy of the License will be saved on your system and can be found throught</br>System Overview after installation. It is also posted at https://pearos.xyz/legal/license</sub></p>
+<sub><p align="center" class="license-sub-text"><sub>A licenszszerződés másolata megtalálható lesz a rendszeren és elolvasható a</br>System Overview ablakban telepítés után. Az interneten is megtalálható a https://pearos.xyz/legal/license címen.</sub></p>
 	  </div>
 
     <div class="tab">
@@ -183,8 +183,8 @@ The platform for online dispute resolution of the European Commission can be rea
 
        <div class="movement-buttons">
         <div class="grid-container-agreement">
-          <button onclick="alert('You must agree to the Terms and Conditions to install pearOS')" class="install-button-agreement" id="moooove-forward-btn"> Disagree </button>
-	  <button onclick="showAgreementModal();" class="install-button-agreement" id="move-forward-btn"> Agree </button>
+          <button onclick="alert('A licenszszerződésben leírtakat el kell fogadnia a pearOS telepítéséhez.')" class="install-button-agreement" id="moooove-forward-btn"> Elutasítás </button>
+	  <button onclick="showAgreementModal();" class="install-button-agreement" id="move-forward-btn"> Elfogadás </button>
         </div>
 
 
@@ -195,10 +195,10 @@ The platform for online dispute resolution of the European Commission can be rea
     <div id="agreement-modal" class="agreement-modal">
       <div class="agreement-modal-content">
         <img class="agreement-modal-logo" height="100px" src="../../resources/nicec0re-logo.png"/>
-        <p class="agreement-modal-text">I have read and agree to the terms of the software license agreement.</p>
+        <p class="agreement-modal-text">Elolvastam és elfogadom a szoftver licenszszerződését.</p>
         <div class="agreement-modal-buttons">
-          <button onclick="closeAgreementModal();" class="install-button-agreement">Disagree</button>
-          <button onclick="confirmAgreement();" class="install-button-agreement">Agree</button>
+          <button onclick="closeAgreementModal();" class="install-button-agreement">Elutasítás</button>
+          <button onclick="confirmAgreement();" class="install-button-agreement">Elfogadás</button>
         </div>
       </div>
     </div>
