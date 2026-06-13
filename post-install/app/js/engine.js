@@ -375,7 +375,7 @@ function select_language() {
                               } else if (strUser == "Swedish (Sweden)") {
                                   fs.writeFileSync('/tmp/locale', 'sv_SE.UTF-8');
                                      window.location.href='lg/sv_SE/page_keymap.html';
-                                } else if (strUser == "Hungarian (Hungray)") {
+                                } else if (strUser == "Hungarian (Hungary)") {
                                     fs.writeFileSync('/tmp/locale', 'hu_HU.UTF-8');
                                        window.location.href='lg/hu_HU/page_keymap.html';
                                   }
